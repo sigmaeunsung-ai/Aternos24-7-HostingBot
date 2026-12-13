@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "polymerson3.aternos.me",
+    "port": 14865,
     "version": "",
     "try-creative": false
   },
